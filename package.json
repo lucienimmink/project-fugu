@@ -104,7 +104,7 @@
   },
   "homepage": "https://github.com/lucienimmink/project-fugu#readme",
   "volta": {
-    "node": "22.23.4",
+    "node": "22.23.5",
     "npm": "10.9.11"
   }
 }
